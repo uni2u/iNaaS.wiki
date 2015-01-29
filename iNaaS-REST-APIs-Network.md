@@ -1,6 +1,8 @@
 # /wm/ml2/networks
 
+iNaaS using iNaaS ml2 mechanism driver.
 
+Create/Update/Delete Network by OpenStack.
 
 ***
 GET
