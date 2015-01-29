@@ -1,6 +1,8 @@
 # /wm/ml2/ports
 
+iNaaS using iNaaS ml2 mechanism driver.
 
+Create/Update/Delete Port by OpenStack.
 
 ***
 GET
