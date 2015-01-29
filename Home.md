@@ -1,6 +1,6 @@
 # Welcome to OpenIRIS-iNaaS.
 
-The OpenIRIS-iNaaS(a.k.a iNaaS, project name is Harmonia) is virtual network SDN Controller.
+The OpenIRIS-iNaaS(a.k.a iNaaS) is virtual network SDN Controller.
 
 iNaaS module is inside OpenIRIS SDN Controller.
 
@@ -22,5 +22,4 @@ iNaaS module is inside OpenIRIS SDN Controller.
 ### _Yongyoon SHIN_
 * Senior Researcher, SDN research Section, ETRI.
 * Committer
-* OpenIRIS-iNaaS Virtual Network
-* OpenIRIS-iNaaS OpenStack plugin
+* OpenIRIS-iNaaS ML2 Module, OpenStack ML2 mechanism driver
