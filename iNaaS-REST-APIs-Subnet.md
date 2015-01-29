@@ -1,13 +1,6 @@
 # /wm/ml2/subnets
 
 
-***
-POST
-
-
-***
-PUT
-
 
 ***
 GET
@@ -52,6 +45,3 @@ GET
         }
     ]
 
-
-***
-DELETE
