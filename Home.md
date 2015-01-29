@@ -14,9 +14,9 @@ iNaaS module is inside OpenIRIS SDN Controller.
 
 * [Networks](https://github.com/uni2u/iNaaS/wiki/iNaaS-REST-APIs-Network)
 
-* [Subnets](https://github.com/uni2u/iNaaS/wiki/iNaaS-REST-APIs-Subnets)
+* [Subnets](https://github.com/uni2u/iNaaS/wiki/iNaaS-REST-APIs-Subnet)
 
-* [Ports](https://github.com/uni2u/iNaaS/wiki/iNaaS-REST-APIs-Ports)
+* [Ports](https://github.com/uni2u/iNaaS/wiki/iNaaS-REST-APIs-Port)
 
 * [iNaaS Topology](https://github.com/uni2u/iNaaS/wiki/iNaaS-REST-APIs-Topology)
 
