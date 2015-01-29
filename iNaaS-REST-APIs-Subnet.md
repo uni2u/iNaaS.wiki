@@ -1,6 +1,8 @@
 # /wm/ml2/subnets
 
+iNaaS using iNaaS ml2 mechanism driver.
 
+Create/Update/Delete Subnet by OpenStack.
 
 ***
 GET
