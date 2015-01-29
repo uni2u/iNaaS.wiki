@@ -1,13 +1,6 @@
 # /wm/ml2/networks
 
 
-***
-POST
-
-
-***
-PUT
-
 
 ***
 GET
@@ -46,8 +39,3 @@ GET
             "provider:segmentation_id": null
         }
     ]
-
-
-
-***
-DELETE
