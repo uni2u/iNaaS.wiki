@@ -6,6 +6,10 @@ iNaaS module is inside OpenIRIS SDN Controller.
 
 [You want download OpenIRIS Controller is here.](https://github.com/bjlee72/IRIS)
 
+OpenIRIS is fure SDN Controller.
+
+iNaaS using OpenIRIS core module.
+
 
 
 ***
