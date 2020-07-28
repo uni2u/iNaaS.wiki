@@ -27,14 +27,6 @@ iNaaS using OpenIRIS core module.
 
 ***
 
-### _Saehoon KANG_
-* Senior Researcher, SDN Research Section, ETRI.
-* OpenIRIS-iNaaS Sub-group manager
-
-### _Jiyoung KWAK_
-* Senior Researcher, SDN Research Section, ETRI.
-* OpenIRIS-iNaaS Policy based Flow
-
 ### _Yongyoon SHIN_
 * Senior Researcher, SDN research Section, ETRI.
 * Committer
